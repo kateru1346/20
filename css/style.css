@@ -1,0 +1,387 @@
+@font-face
+{
+  font-family: 'Raleway';
+  src: url('../fonts/Raleway-Medium.ttf') format('truetype');
+  font-weight: 500;
+}
+
+@font-face
+{
+  font-family: 'Raleway';
+  src: url('../fonts/Raleway-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+}
+
+@font-face
+{
+  font-family: 'Raleway';
+  src: url('../fonts/Raleway-Bold.ttf') format('truetype');
+  font-weight: 700;
+}
+
+*
+{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+}
+
+.top_menu
+{
+    text-align: center;
+}
+
+.menu_item
+{
+    list-style: none;
+	display: inline-block;
+}
+
+.menu_link
+{
+    text-decoration: none;
+    padding: 0 20px;
+    line-height: 80px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #282b30;
+    display: inline-block;
+}
+
+.top_block_wrapper
+{
+    background: url('../images/top_block.jpg') center center;
+    background-size: cover;
+    padding: 175px 0;
+    text-align: center;
+}
+
+.top_block_title_wrapper
+{
+    background: rgba(0, 0, 0, 0.75);
+    padding: 20px;
+    display: inline-block;
+}
+
+.top_block_title
+{
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+    font-size: 48px;
+    line-height: 64px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.content_wrapper
+{
+    padding: 60px 20px;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.content_title
+{
+    font-family: 'Oswald', sans-serif;
+    font-size: 36px;
+    line-height: 46px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #282b30;
+    margin: 0 0 40px;
+}
+
+.text
+{
+    font-family: 'Raleway', sans-serif;
+    font-size: 19px;
+    line-height: 27px;
+    font-weight: 500;
+    margin: 0 0 25px;
+    color: #282b30;
+    max-width: 560px;
+}
+
+.content_list
+{
+    margin: 0 0 40px;
+    padding: 0 0 0 20px;
+}
+
+.content_list_item
+{
+    font-family: 'Raleway', sans-serif;
+    font-size: 19px;
+    line-height: 27px;
+    font-weight: 500;
+    margin: 0 0 10px;
+    color: #282b30;
+    max-width: 380px;
+}
+
+.order_button
+{
+    background: #0fa8ea;
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 16px;
+    line-height: 52px;
+    font-weight: 700;
+    border-radius: 26px;
+    padding: 0 50px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.button_light
+{
+    background: none;
+    color: #0fa8ea;
+	border: 1px solid #0fa8ea;
+    font-family: 'Raleway', sans-serif;
+    font-size: 16px;
+    line-height: 52px;
+    font-weight: 700;
+    border-radius: 26px;
+    padding: 0 50px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.order_title
+{
+    max-width: 340px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 26px;
+    line-height: 32px;
+    font-weight: 500;
+    color: #2b2b2b;
+    margin: 0 0 26px;
+}
+
+.order_text_wrapper
+{
+    display: inline-block;
+    width: 430px;
+    margin-right: 110px;
+	vertical-align: middle;
+}
+
+.order_picture_wrapper
+{
+    display: inline-block;
+	vertical-align: middle;
+}
+
+.bottom_menu
+{
+    background: #e8e6eb;
+    text-align: center;
+}
+
+
+
+
+.form {
+    height: auto;
+    min-height: 513px;
+    background-color: #e8e6eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.sub {
+    text-align: center;
+    max-width: 536px;
+}
+
+.sub h1 {
+    font-size: 36px;
+    letter-spacing: 0px;
+    line-height: 46px;
+    text-transform: uppercase;
+    color: #282b30;
+    font-weight: 500;
+    font-family: "Oswald", sans-serif;
+    margin-bottom: 20px;
+}
+
+.ptext {
+    width: 100%;
+    font-size: 19px;
+    line-height: 30px;
+    color: #2b2b2b;
+    font-weight: 500;
+    font-family: "Raleway", sans-serif;
+    margin-bottom: 30px;
+}
+
+.email-form {
+    width: 100%;
+    max-width: 539px;
+}
+
+.input-wrapper {
+    position: relative;
+    width: 100%;
+    height: 60px;
+    border-radius: 30px;
+    background-color: #ffffff;
+    border: 1px solid #0fa8ea;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.input-icon {
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+    fill: #777777;
+}
+
+.input-field {
+    width: calc(100% - 60px);
+    height: 100%;
+    padding: 0 20px;
+    border: none;
+    outline: none;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    color: #777777;
+    font-weight: 500;
+    background: transparent;
+    cursor: text; 
+}
+
+.input-field::placeholder {
+    color: #777777;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.select-wrapper {
+    position: relative;
+    width: 100%;
+    height: 60px;
+    border-radius: 30px;
+    background-color: #ffffff;
+    border: 1px solid #0fa8ea;
+    overflow: hidden;
+    margin-bottom: 20px;
+    cursor: pointer; 
+}
+
+.custom-select {
+    width: 100%;
+    height: 100%;
+    padding: 0 20px;
+    border: none;
+    outline: none;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    color: #777777;
+    font-weight: 500;
+    background: transparent;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    cursor: pointer; 
+}
+
+.custom-select {
+    background-image: url('down-arrow.png'); 
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px 16px; 
+    padding-right: 40px; 
+}
+
+.select-arrow {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid #777777;
+    pointer-events: none;
+}
+
+.checkboxes-wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.custom-checkbox {
+    display: block;
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    font-family: "Raleway", sans-serif;
+    color: #2b2b2b;
+    user-select: none;
+    cursor: pointer; 
+}
+
+.custom-checkbox input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.custom-checkbox .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 24px;
+    width: 24px;
+    background-image: url('checkbox-clean.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: opacity 0.2s;
+}
+
+.custom-checkbox input:checked ~ .checkmark {
+    background-image: url('checkbox-checked.png');
+}
+
+.btn {
+    width: 100%;
+    max-width: 539px;
+    height: 60px;
+    border-radius: 30px;
+    background-color: #0fa8ea;
+    border: none;
+    color: #ffffff;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    line-height: 60px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #0d94d0;
+}
